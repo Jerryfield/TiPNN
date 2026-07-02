@@ -1,0 +1,301 @@
+Namespace(adversarial_temperature=0.5, aggregate_func='pna', batch_size=32, dataset='YAGO', gpus=[0], grad_norm=1.0, hidden_dims=[64, 64, 64, 64], history_len=8, input_dim=64, layer_norm=True, lr=0.0001, message_func='distmult', metric=['mrr', 'hits@1', 'hits@3', 'hits@10'], n_epoch=20, n_worker=0, negative_num=64, pretrain_name=None, short_cut=True, test=False, time_encoding=True, time_encoding_independent=True)
+[]
+# Sanity Check: stat name : bsize:32-neg:64-hislen:8-msg:distmult-aggr:pna-dim:64+[64, 64, 64, 64]|True|True|True|True
+# Sanity Check:  entities: 10623
+# Sanity Check:  relations: 10
+# Sanity Check:  edges: 161540
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+start training
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+epoch:0 Time: 2026-06-02 10:28:35
+average binary cross entropy: 212.040367535847
+valid dataset eval:
+/newSSD/MrLiu/miniconda3/envs/TiPNN/lib/python3.8/site-packages/torch/functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:3526.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+{
+    "mrr": 0.846700131893158,
+    "hits@1": 0.8026430010795593,
+    "hits@3": 0.8887466192245483,
+    "hits@10": 0.8995543718338013,
+    "time": "2026-06-02 10:49:27"
+}
+best_mrr updated(epoch 0)!
+
+---------------------------------
+
+epoch:1 Time: 2026-06-02 10:49:27
+average binary cross entropy: 74.8860673515506
+valid dataset eval:
+{
+    "mrr": 0.8553668856620789,
+    "hits@1": 0.8183937072753906,
+    "hits@3": 0.8904368877410889,
+    "hits@10": 0.9000921845436096,
+    "time": "2026-06-02 11:10:22"
+}
+best_mrr updated(epoch 1)!
+
+---------------------------------
+
+epoch:2 Time: 2026-06-02 11:10:22
+average binary cross entropy: 20.47844020322474
+valid dataset eval:
+{
+    "mrr": 0.8565810918807983,
+    "hits@1": 0.8196486234664917,
+    "hits@3": 0.8913589119911194,
+    "hits@10": 0.9006556272506714,
+    "time": "2026-06-02 11:31:12"
+}
+best_mrr updated(epoch 2)!
+
+---------------------------------
+
+epoch:3 Time: 2026-06-02 11:31:12
+average binary cross entropy: 3.2778702258017005
+valid dataset eval:
+{
+    "mrr": 0.86072838306427,
+    "hits@1": 0.8286892175674438,
+    "hits@3": 0.891333281993866,
+    "hits@10": 0.8987604379653931,
+    "time": "2026-06-02 11:51:58"
+}
+best_mrr updated(epoch 3)!
+
+---------------------------------
+
+epoch:4 Time: 2026-06-02 11:51:58
+average binary cross entropy: 0.19115560731055534
+valid dataset eval:
+{
+    "mrr": 0.8617367744445801,
+    "hits@1": 0.8290477991104126,
+    "hits@3": 0.8922808766365051,
+    "hits@10": 0.9010397791862488,
+    "time": "2026-06-02 12:12:43"
+}
+best_mrr updated(epoch 4)!
+
+---------------------------------
+
+epoch:5 Time: 2026-06-02 12:12:43
+average binary cross entropy: 0.10988019527640285
+valid dataset eval:
+{
+    "mrr": 0.8602085709571838,
+    "hits@1": 0.8262817859649658,
+    "hits@3": 0.8925113677978516,
+    "hits@10": 0.9007580876350403,
+    "time": "2026-06-02 12:33:28"
+}
+
+---------------------------------
+
+epoch:6 Time: 2026-06-02 12:33:28
+average binary cross entropy: 0.10972801571412058
+valid dataset eval:
+{
+    "mrr": 0.8606002926826477,
+    "hits@1": 0.8262305855751038,
+    "hits@3": 0.8926650285720825,
+    "hits@10": 0.9012446999549866,
+    "time": "2026-06-02 12:54:13"
+}
+
+---------------------------------
+
+epoch:7 Time: 2026-06-02 12:54:13
+average binary cross entropy: 0.1091050629653491
+valid dataset eval:
+{
+    "mrr": 0.863993763923645,
+    "hits@1": 0.8332223296165466,
+    "hits@3": 0.8925113677978516,
+    "hits@10": 0.9009373784065247,
+    "time": "2026-06-02 13:15:05"
+}
+best_mrr updated(epoch 7)!
+
+---------------------------------
+
+epoch:8 Time: 2026-06-02 13:15:05
+average binary cross entropy: 0.10940258101973592
+valid dataset eval:
+{
+    "mrr": 0.8638548851013184,
+    "hits@1": 0.8330686688423157,
+    "hits@3": 0.892178475856781,
+    "hits@10": 0.9006556272506714,
+    "time": "2026-06-02 13:36:01"
+}
+
+---------------------------------
+
+epoch:9 Time: 2026-06-02 13:36:01
+average binary cross entropy: 0.10965801914036274
+valid dataset eval:
+{
+    "mrr": 0.8635625839233398,
+    "hits@1": 0.832044243812561,
+    "hits@3": 0.8927162885665894,
+    "hits@10": 0.9009885787963867,
+    "time": "2026-06-02 13:57:03"
+}
+
+---------------------------------
+
+epoch:10 Time: 2026-06-02 13:57:03
+average binary cross entropy: 0.10928928386810713
+valid dataset eval:
+{
+    "mrr": 0.8643574118614197,
+    "hits@1": 0.8344004154205322,
+    "hits@3": 0.892178475856781,
+    "hits@10": 0.9011166095733643,
+    "time": "2026-06-02 14:18:05"
+}
+best_mrr updated(epoch 10)!
+
+---------------------------------
+
+epoch:11 Time: 2026-06-02 14:18:05
+average binary cross entropy: 0.10915167029020263
+valid dataset eval:
+{
+    "mrr": 0.8666256666183472,
+    "hits@1": 0.8383445143699646,
+    "hits@3": 0.8926138281822205,
+    "hits@10": 0.9009117484092712,
+    "time": "2026-06-02 14:38:58"
+}
+best_mrr updated(epoch 11)!
+
+---------------------------------
+
+epoch:12 Time: 2026-06-02 14:38:58
+average binary cross entropy: 0.10899550784506448
+valid dataset eval:
+{
+    "mrr": 0.8666970729827881,
+    "hits@1": 0.8388311266899109,
+    "hits@3": 0.8919991850852966,
+    "hits@10": 0.9002458453178406,
+    "time": "2026-06-02 14:59:46"
+}
+best_mrr updated(epoch 12)!
+
+---------------------------------
+
+epoch:13 Time: 2026-06-02 14:59:46
+average binary cross entropy: 0.10904738707258933
+valid dataset eval:
+{
+    "mrr": 0.8645755648612976,
+    "hits@1": 0.8345797061920166,
+    "hits@3": 0.8924089670181274,
+    "hits@10": 0.9005787968635559,
+    "time": "2026-06-02 15:20:27"
+}
+
+---------------------------------
+
+epoch:14 Time: 2026-06-02 15:20:27
+average binary cross entropy: 0.1088022331516372
+valid dataset eval:
+{
+    "mrr": 0.8672683238983154,
+    "hits@1": 0.839932382106781,
+    "hits@3": 0.8924345374107361,
+    "hits@10": 0.900476336479187,
+    "time": "2026-06-02 15:41:13"
+}
+best_mrr updated(epoch 14)!
+
+---------------------------------
+
+epoch:15 Time: 2026-06-02 15:41:13
+average binary cross entropy: 0.10906613144978154
+valid dataset eval:
+{
+    "mrr": 0.8675138354301453,
+    "hits@1": 0.8398043513298035,
+    "hits@3": 0.8929467797279358,
+    "hits@10": 0.9007580876350403,
+    "time": "2026-06-02 16:02:00"
+}
+best_mrr updated(epoch 15)!
+
+---------------------------------
+
+epoch:16 Time: 2026-06-02 16:02:00
+average binary cross entropy: 0.10881787538501184
+valid dataset eval:
+{
+    "mrr": 0.8673615455627441,
+    "hits@1": 0.8398555517196655,
+    "hits@3": 0.8926650285720825,
+    "hits@10": 0.9010397791862488,
+    "time": "2026-06-02 16:22:47"
+}
+
+---------------------------------
+
+epoch:17 Time: 2026-06-02 16:22:47
+average binary cross entropy: 0.10912362815694111
+valid dataset eval:
+{
+    "mrr": 0.8658075928688049,
+    "hits@1": 0.8372688293457031,
+    "hits@3": 0.892178475856781,
+    "hits@10": 0.9005275964736938,
+    "time": "2026-06-02 16:43:33"
+}
+
+---------------------------------
+
+epoch:18 Time: 2026-06-02 16:43:33
+average binary cross entropy: 0.10890122301431328
+valid dataset eval:
+{
+    "mrr": 0.8666691780090332,
+    "hits@1": 0.8382420539855957,
+    "hits@3": 0.8925626277923584,
+    "hits@10": 0.9003995060920715,
+    "time": "2026-06-02 17:04:17"
+}
+
+---------------------------------
+
+epoch:19 Time: 2026-06-02 17:04:17
+average binary cross entropy: 0.1086479342752477
+valid dataset eval:
+{
+    "mrr": 0.8705046772956848,
+    "hits@1": 0.8453874588012695,
+    "hits@3": 0.8930236101150513,
+    "hits@10": 0.9011166095733643,
+    "time": "2026-06-02 17:25:01"
+}
+best_mrr updated(epoch 19)!
+
+---------------------------------
+
+Final eval test dataset with best model:...
+
+Load Model name: bsize:32-neg:64-hislen:8-msg:distmult-aggr:pna-dim:64+[64, 64, 64, 64]|True|True|True|True. Using best epoch : 19. 
+
+args:Namespace(adversarial_temperature=0.5, aggregate_func='pna', batch_size=32, dataset='YAGO', gpus=[0], grad_norm=1.0, hidden_dims=[64, 64, 64, 64], history_len=8, input_dim=64, layer_norm=True, lr=0.0001, message_func='distmult', metric=['mrr', 'hits@1', 'hits@3', 'hits@10'], n_epoch=20, n_worker=0, negative_num=64, pretrain_name=None, short_cut=True, test=False, time_encoding=True, time_encoding_independent=True).
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+start test
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+{
+    "mrr": 0.9148117899894714,
+    "hits@1": 0.8965095281600952,
+    "hits@3": 0.9319134950637817,
+    "hits@10": 0.9354588985443115,
+    "time": "2026-06-02 17:28:08"
+}
